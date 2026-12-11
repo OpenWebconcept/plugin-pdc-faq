@@ -2,6 +2,12 @@
 
 This README documents whatever steps are necessary to get this plugin up and running.
 
+### Requirements
+
+The following plugins must be installed and active:
+
+* [OpenPDC Base](https://github.com/OpenWebconcept/plugin-pdc-base)
+
 ### How do I get set up?
      
 * Unzip and/or move all files to the /wp-content/plugins/pdc-faq directory
