@@ -27,7 +27,7 @@ class Plugin extends BasePlugin
      *
      * @const string VERSION
      */
-    const VERSION = '3.1.4';
+    const VERSION = '3.2.0';
 
     protected function checkForUpdate()
     {

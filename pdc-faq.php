@@ -4,7 +4,7 @@
  * Plugin Name:       PDC FAQ
  * Plugin URI:        https://www.openwebconcept.nl/
  * Description:       Plugin to create the frequently asked questions section for a PDC item.
- * Version:           3.1.4
+ * Version:           3.2.0
  * Requires Plugins:  pdc-base
  * Author:            Yard Digital Agency
  * Author URI:        https://www.yard.nl/
